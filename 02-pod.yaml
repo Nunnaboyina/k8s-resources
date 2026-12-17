@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+  namespace: roboshop
+spec:
+  containers:  #list -- starts with -
+  - name: nginx  # container name
+    image: nginx:1.26   # container image
+    ports:              # list -- container port -- default 80
+    - containerPort: 80
+
