@@ -20,5 +20,5 @@ spec:
         cpu: "50m"  #millicore
         memory: "68Mi"  #RAM - MB
       limits:
-        cpu: "50 m"
+        cpu: "50m"
         memory: "70Mi"
