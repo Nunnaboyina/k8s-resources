@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: ReplicaSet
+metadata:
+  name: frontend
+  labels:
+    project: roboshop
+    environemt: development
+    component: frontend
+spec:
+# modify replicas according to your use
+  replicas: 3
+  selector:
+    matchLabels:
+      tier: frontend
+# POD definition , no name should be provided, replicate set creates a new pod name
+template:
+  metadata:
+    labels:
+      tier: frontend
+  spec:
+    containers:
+     - name: nginx
+       image: nginx:1.26
+       ports:
+        - containerPort: 80

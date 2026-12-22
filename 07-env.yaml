@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: envi-demo
+  labels:
+    environment: development
+    project: roboshop
+    component: roboshop-frontend
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.26
+    ports:
+    - containerPort: 80
+    env:
+    - name: course
+      value: devsecops
+    - name: trainer
+      value: sivakumar
+    - name: duration
+      value: 15hrs
